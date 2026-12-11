@@ -4,6 +4,7 @@
   "description": "8-bit sound effects generator based on sfxr",
   "main": "sfxr.js",
   "module": "sfxr.mjs",
+  "types": "sfxr.d.ts",
   "exports": {
     ".": {
       "import": "./sfxr.mjs",
@@ -52,8 +53,12 @@
   "files": [
     "sfxr.js",
     "sfxr.mjs",
+    "sfxr.d.ts",
+    "sfxr.d.mts",
     "riffwave.js",
     "riffwave.mjs",
+    "riffwave.d.ts",
+    "riffwave.d.mts",
     "UNLICENSE",
     "README.md",
     "sfxr-to-wav"
